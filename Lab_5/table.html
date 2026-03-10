@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Table</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header class="flex items-center gap-6 p-4 border-b">
+        <div>
+            <input type="checkbox" class="scale-125">
+        </div>
+        <div class="flex items-center bg-gray-100 border rounded">
+            <div class="flex items-center gap-2  px-3 py-1 cursor-pointer text-gray-500">
+                <i class="fa-solid fa-server text-gray-500"></i>
+                <p>Card</p>
+            </div>
+            <div class="flex items-center gap-2 border rounded px-3 py-1 cursor-pointer bg-white font-semibold">
+                <i class="fa-solid fa-list text-gray-600"></i>
+                <p>List</p>
+            </div>
+        </div>
+        <div class="ml-auto flex items-center gap-2">
+            <i class="fa-regular fa-paste"></i>
+            <p>Display</p>
+        </div>
+        <div class="flex items-center gap-2">
+            <i class="fa-solid fa-align-left"></i>
+            <p>Sort by</p>
+        </div>
+        <div class="flex items-center gap-2">
+            <i class="fa-solid fa-ellipsis-vertical"></i>
+            <p>Actions</p>
+        </div>
+    </header>
+    <div>
+        <table class="w-full text-left">
+
+            <thead class="bg-gray-800 text-gray-300 text-sm">
+            <tr>
+                <th class="p-3 w-10"></th>
+                <th class="p-3 border-r">Address</th>
+                <th class="p-3 text-end">Property Type</th>
+                <th class="p-3 pr-6 text-end">Beds</th>
+                <th class="p-3">Sq Ft</th>
+                <th class="p-3 text-end pr-6">Owner Email</th>
+            </tr>
+            </thead>
+
+            <tbody class="text-sm">
+
+            <tr class="border-b hover:bg-gray-100">
+                <td class="p-3"><input type="checkbox" class="scale-125"></td>
+
+                <td class="p-3 border-r">
+                    <p class="font-semibold">741 OTT ST</p>
+                    <p class="text-gray-500 text-xs">BRANCHVILLE, SC, 29432</p>
+                </td>
+
+                <td class="p-3 text-end">Single Family Residential</td>
+                <td class="p-3 text-end">3</td>
+                <td class="p-3">1,356</td>
+
+                <td class="p-3 text-center text-end pr-6">
+                    <i class="fa-solid fa-magnifying-glass text-gray-500"></i>
+                </td>
+            </tr>
+
+            <tr class="border-b bg-gray-50 hover:bg-gray-100">
+                <td class="p-3"><input type="checkbox" class="scale-125"></td>
+
+                <td class="p-3 border-r">
+                    <p class="font-semibold">130 HUNTER ST</p>
+                    <p class="text-gray-500 text-xs">BRANCHVILLE, SC, 29432</p>
+                </td>
+
+                <td class="p-3 text-end">Single Family Residential</td>
+                <td class="p-3 text-end">2</td>
+                <td class="p-3">1,383</td>
+
+                <td class="p-3 text-center text-end pr-6">
+                    <i class="fa-solid fa-magnifying-glass text-gray-500"></i>
+                </td>
+            </tr>
+
+            <tr class="border-b hover:bg-gray-100">
+                <td class="p-3"><input type="checkbox" class="scale-125"></td>
+
+                <td class="p-3 border-r">
+                    <p class="font-semibold">7685 FREEDOM RD</p>
+                    <p class="text-gray-500 text-xs">BRANCHVILLE, SC, 29432</p>
+                </td>
+
+                <td class="p-3 text-end">Mobile/Manufactured Home</td>
+                <td class="p-3 text-end">3</td>
+                <td class="p-3">1,344</td>
+
+                <td class="p-3 text-center">
+                    <!--<i class="fa-solid fa-magnifying-glass text-gray-500"></i>-->
+                </td>
+            </tr>
+
+            <tr class="border-b bg-gray-50 hover:bg-gray-100">
+                <td class="p-3"><input type="checkbox" class="scale-125"></td>
+
+                <td class="p-3 border-r">
+                    <p class="font-semibold">7315 FREEDOM RD</p>
+                    <p class="text-gray-500 text-xs">BRANCHVILLE, SC, 29432</p>
+                </td>
+
+                <td class="p-3 text-end">Single Family Residential</td>
+                <td class="p-3 text-end">6</td>
+                <td class="p-3">4,126</td>
+
+                <td class="p-3 text-center text-end pr-6">
+                    <i class="fa-solid fa-magnifying-glass text-gray-500"></i>
+                </td>
+            </tr>
+
+            <tr class="border-b hover:bg-gray-100">
+                <td class="p-3"><input type="checkbox" class="scale-125"></td>
+
+                <td class="p-3 border-r">
+                    <p class="font-semibold">490 FAIREY ST</p>
+                    <p class="text-gray-500 text-xs">BRANCHVILLE, SC, 29432</p>
+                </td>
+
+                <td class="p-3 text-end">Single Family Residential</td>
+                <td class="p-3 text-end">4</td>
+                <td class="p-3">2,484</td>
+
+                <td class="p-3 text-center text-end pr-6">
+                    <i class="fa-solid fa-magnifying-glass text-gray-500"></i>
+                </td>
+            </tr>
+
+            <tr class="bg-gray-50 hover:bg-gray-100">
+                <td class="p-3"><input type="checkbox" class="scale-125"></td>
+
+                <td class="p-3 border-r">
+                    <p class="font-semibold">1051 OTT ST</p>
+                    <p class="text-gray-500 text-xs">BRANCHVILLE, SC, 29432</p>
+                </td>
+
+                <td class="p-3 text-end">Single Family Residential</td>
+                <td class="p-3 text-end">2</td>
+                <td class="p-3">850</td>
+
+                <td class="p-3 text-center text-end pr-6">
+                    <i class="fa-solid fa-magnifying-glass text-gray-500"></i>
+                </td>
+            </tr>
+
+            </tbody>
+
+        </table>
+    </div>
+</body>
+</html>
